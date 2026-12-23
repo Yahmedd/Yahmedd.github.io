@@ -8,7 +8,12 @@
 <meta property="og:title" content="Ahmed Mejbri | Security Engineer">
 <meta property="og:description" content="ISO 27001 GRC, infrastructure security and DevSecOps.">
 <meta property="og:url" content="https://ahmedmejbri.me">
+<meta property="og:type" content="website">
 <meta property="og:image" content="https://ahmedmejbri.me/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ahmed Mejbri, security engineer: 523 of 730 web requests blocked by the firewall of an AWS lab">
+<link rel="canonical" href="https://ahmedmejbri.me/">
 <meta name="twitter:card" content="summary_large_image">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -87,15 +92,52 @@ h3{font-size:18px;line-height:26px}
 .job li::before{content:"";position:absolute;left:0;top:12px;width:8px;height:1px;background:var(--muted)}
 .job li b{color:var(--text);font-weight:500}
 
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:56px}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:32px 72px;align-items:start;margin-bottom:80px}
+.feature h3{font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.feature h3+p{color:var(--second);margin-top:16px}
+.feature .stack{color:var(--muted);font-size:14px;line-height:20px;margin-top:16px}
+.feature .stack a+a{margin-left:16px}
+.feature figcaption{margin-top:20px;color:var(--second);font-size:15px;line-height:24px}
+.key{display:flex;gap:24px;font-size:14px;line-height:20px;color:var(--second);margin-bottom:20px}
+.key span{display:flex;align-items:center;gap:8px}
+.key i{width:12px;height:12px}
+.full,.partial,.gap{display:block;border-radius:15%;border:1.5px solid var(--accent)}
+.full{background:var(--accent)}
+.partial{background:linear-gradient(135deg,var(--accent) 50%,transparent 50%)}
+.gap{border-color:var(--muted)}
+.fw+.fw{margin-top:24px}
+.fw p{display:flex;justify-content:space-between;gap:16px;margin-bottom:8px;font-size:15px;line-height:24px}
+.fw p b{font-weight:500}.fw p span{color:var(--second);font-variant-numeric:tabular-nums}
+.cells{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px}
+.cells i{aspect-ratio:1}
+.cells i:hover{outline:2px solid var(--text);outline-offset:1px}
+.key .dot,.key .ring{border-radius:50%}.key .dot{background:var(--accent)}.key .ring{border:2px solid var(--muted)}
+.dom{display:grid;grid-template-columns:144px minmax(0,1fr);gap:16px;align-items:center;font-size:15px;line-height:20px}
+.dom svg{display:block;width:100%;overflow:visible}
+.dom .grid{stroke:var(--line)}.dom .gapline{stroke:var(--muted);stroke-width:2}
+.dom .now{fill:var(--accent);stroke:var(--bg);stroke-width:2}
+.dom .target{fill:var(--bg);stroke:var(--muted);stroke-width:2}
+.dom:not(.axis):hover span{color:var(--accent)}
+.axis text{fill:var(--muted);font:400 13px var(--mono);text-anchor:middle}
+details{margin-top:12px;font-size:14px;line-height:20px;color:var(--second)}
+summary{cursor:pointer;display:inline-block;padding:8px 0;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+summary:hover{color:var(--accent)}
+table{border-collapse:collapse;width:100%;margin-top:4px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 0;border-top:1px solid var(--line);text-align:right;font-weight:400}
+th:first-child{text-align:left}thead th{border:0;color:var(--muted)}
+
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:72px}
 .shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
-.shots figcaption{margin-top:16px;color:var(--second);font-size:15px;line-height:24px;max-width:30rem}
+.shots h3{margin-top:20px}
+.shots figcaption p{margin-top:4px;color:var(--second);font-size:15px;line-height:24px;max-width:32rem}
+.shots figcaption .stack{color:var(--muted);font-size:14px;line-height:20px;margin-top:12px}
+.shots .stack a+a{margin-left:16px}
+.more{font-size:20px;margin-bottom:20px}
 .projects li{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:8px 64px;padding:28px 0;border-top:1px solid var(--line)}
 .projects li:last-child{padding-bottom:0}
 .projects h3 a{text-decoration-color:var(--line)}
 .projects p{color:var(--second);max-width:42rem;margin-top:4px}
 .projects .stack{color:var(--muted);font-size:14px;line-height:20px;margin-top:12px}
-.projects .stack a+a{margin-left:16px}
 .result{font:400 14px/22px var(--mono);color:var(--second);padding-top:2px}
 .result b{display:block;font-weight:500;color:var(--accent);font-size:18px;line-height:26px;font-variant-numeric:tabular-nums}
 
@@ -111,6 +153,8 @@ footer{padding:24px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
 
 @media (max-width:860px){
   .wrap{padding:0 20px}
+  .feature{grid-template-columns:minmax(0,1fr);margin-bottom:64px}
+  .dom{grid-template-columns:132px minmax(0,1fr);gap:12px;font-size:14px}
   .hero{grid-template-columns:minmax(0,1fr);gap:48px;min-height:0;padding-top:48px;padding-bottom:56px}
   .focus,.shots,.two,.job,.contact{grid-template-columns:minmax(0,1fr)}
   .focus{gap:32px}.two{gap:56px}
@@ -118,6 +162,8 @@ footer{padding:24px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
   section{padding:56px 0}h2{font-size:28px;margin-bottom:28px}
 }
 @media (max-width:520px){.top nav{gap:16px}.top nav a{font-size:14px}.top nav a[href="#focus"]{display:none}.count{gap:20px}}
+@media (prefers-reduced-motion:no-preference){.proof .hit{animation:fill 1.1s var(--ease) both}}
+@keyframes fill{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
 @media print{.top,.shots,.skip{display:none}.hero{min-height:0;padding:0}section{padding:24px 0;break-inside:avoid-page}}
 </style>
 </head>
@@ -158,6 +204,8 @@ footer{padding:24px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
       <h3>Security Engineer, operational security lead</h3>
       <p class="muted">Exanodia, a French SaaS AI company</p>
       <p>A French SaaS AI company wanted to structure its security and prepare for ISO/IEC 27001:2022.</p>
+      <h4>Result</h4>
+      <p>ISO 27001 implementation in progress, with policies going through management approval; offboarding now means disabling a single account; container images scanned and pinned; the secrets model was adopted by the CTO; weekly non-technical reporting to management.</p>
       <h4>What I did</h4>
       <ul>
         <li><b>ISMS foundations:</b> ISMS framework, 15 security policies (passwords and secrets, backup, vulnerability and incident management, joiners-movers-leavers, data classification, secure development, operations, awareness, continuity, suppliers and cloud, physical security), Statement of Applicability, risk register, risk treatment plan and RACI matrix.</li>
@@ -168,8 +216,6 @@ footer{padding:24px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
         <li><b>Endpoint security:</b> hardening and disk-encryption procedures for team laptops.</li>
         <li><b>Secrets:</b> compared password managers on security, cost and sovereignty, and proposed a defence-in-depth model for people and for application secrets.</li>
       </ul>
-      <h4>Result</h4>
-      <p>ISO 27001 implementation in progress, with policies going through management approval; offboarding now means disabling a single account; container images scanned and pinned; the secrets model was adopted by the CTO; weekly non-technical reporting to management.</p>
     </div>
   </article>
   <article class="job">
@@ -186,19 +232,68 @@ footer{padding:24px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
 
 <section id="projects">
   <h2>Projects, and what each one shows</h2>
-  <div class="shots">
-    <figure><a href="demo/grc-dashboard.html"><img src="img/grc-dashboard.png" width="1000" height="660" loading="lazy" alt="Client dashboard with ISO 27001 readiness and progress over time"></a><figcaption>Client dashboard from the GRC assistant, with a fictional client. Select it to open the live demo.</figcaption></figure>
-    <figure><a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener"><img src="img/detection-tests.png" width="1000" height="660" loading="lazy" alt="Terminal: 19 of 19 custom Suricata rules fire on their attack traffic"></a><figcaption>The 19 custom network rules of the SOC lab, tested against generated attack traffic on every change.</figcaption></figure>
+  <div class="feature">
+    <div>
+      <h3><a href="https://github.com/Yahmedd/nis2-dora-iso27001-mapping" rel="noopener">How far ISO 27001 takes you with NIS2, DORA and SOC 2</a></h3>
+      <p>I mapped each requirement to the ISO 27001:2022 controls that cover it, rated the coverage, and listed the gaps an ISMS must close.</p>
+      <p class="stack">NIS2, DORA, SOC 2</p>
+    </div>
+    <figure>
+    <!-- chart:coverage -->
+    <p class="key"><span><i class="full"></i>Full</span><span><i class="partial"></i>Partial</span><span><i class="gap"></i>Gap</span></p>
+    <div class="fw">
+      <p><b>NIS2</b><span>7 of 15 fully covered</span></p>
+      <div class="cells" role="img" aria-label="NIS2: 7 full, 6 partial, 2 gap"><i class="full" title="Art. 21(1), full: Appropriate and proportionate technical operational and organisational measures based on an all-hazards approach"></i><i class="full" title="Art. 21(2)(a), full: Policies on risk analysis and information system security"></i><i class="full" title="Art. 21(2)(d), full: Supply chain security including relationships with direct suppliers and service providers"></i><i class="full" title="Art. 21(2)(f), full: Policies and procedures to assess the effectiveness of cybersecurity risk-management measures"></i><i class="full" title="Art. 21(2)(g), full: Basic cyber hygiene practices and cybersecurity training"></i><i class="full" title="Art. 21(2)(h), full: Policies and procedures regarding the use of cryptography and where appropriate encryption"></i><i class="full" title="Art. 21(2)(i), full: Human resources security access control policies and asset management"></i><i class="partial" title="Art. 20(1), partial: Management bodies approve the cybersecurity risk-management measures and oversee their implementation; they can be held liable"></i><i class="partial" title="Art. 20(2), partial: Members of management bodies follow cybersecurity training; staff offered similar training regularly"></i><i class="partial" title="Art. 21(2)(b), partial: Incident handling"></i><i class="partial" title="Art. 21(2)(c), partial: Business continuity (backup management and disaster recovery) and crisis management"></i><i class="partial" title="Art. 21(2)(e), partial: Security in network and information system acquisition development and maintenance including vulnerability handling and disclosure"></i><i class="partial" title="Art. 21(2)(j), partial: Multi-factor or continuous authentication; secured voice video and text communications; secured emergency communication systems"></i><i class="gap" title="Art. 23(1)-(4), gap: Report significant incidents to the CSIRT or competent authority: early warning within 24 h; incident notification within 72 h; final report within one month"></i><i class="gap" title="Art. 21 + national law, gap: Registration and supervision as an essential or important entity"></i></div>
+    </div>
+    <div class="fw">
+      <p><b>DORA</b><span>4 of 17 fully covered</span></p>
+      <div class="cells" role="img" aria-label="DORA: 4 full, 10 partial, 3 gap"><i class="full" title="Art. 9, full: Protection and prevention: security policies network security access control cryptography change and patch management"></i><i class="full" title="Art. 10, full: Detection of anomalous activities with multiple layers of control and alert thresholds"></i><i class="full" title="Art. 12, full: Backup policies restoration and recovery procedures and methods"></i><i class="full" title="Art. 17, full: ICT-related incident management process: detect manage log and follow up"></i><i class="partial" title="Art. 5, partial: Management body defines approves oversees and is accountable for the ICT risk management framework"></i><i class="partial" title="Art. 6, partial: Documented ICT risk management framework reviewed at least yearly and after major incidents"></i><i class="partial" title="Art. 8, partial: Identify and classify ICT-supported functions information assets and dependencies"></i><i class="partial" title="Art. 11, partial: ICT business continuity policy and response and recovery plans tested regularly"></i><i class="partial" title="Art. 13-14, partial: Learning and evolving; crisis communication plans"></i><i class="partial" title="Art. 18, partial: Classification of ICT-related incidents and cyber threats using DORA criteria"></i><i class="partial" title="Art. 24-25, partial: Risk-based digital operational resilience testing programme (vulnerability assessments; scenario tests; penetration tests…)"></i><i class="partial" title="Art. 28, partial: Third-party risk strategy and register of information on all ICT service providers"></i><i class="partial" title="Art. 30, partial: Key contractual provisions for ICT services (service levels; audit and access rights; exit strategies…)"></i><i class="partial" title="Art. 45, partial: Voluntary sharing of cyber threat information within trusted communities"></i><i class="gap" title="Art. 19, gap: Report major ICT-related incidents to the competent authority (initial; intermediate; final reports)"></i><i class="gap" title="Art. 26-27, gap: Threat-led penetration testing (TLPT) at least every 3 years for designated entities"></i><i class="gap" title="Art. 31-44, gap: Oversight framework for critical ICT third-party providers"></i></div>
+    </div>
+    <div class="fw">
+      <p><b>SOC 2</b><span>31 of 40 fully covered</span></p>
+      <div class="cells" role="img" aria-label="SOC 2: 31 full, 7 partial, 2 gap"><i class="full" title="CC1.3, full: Clear structure, reporting lines and responsibilities"></i><i class="full" title="CC1.4, full: Hiring, training and keeping skilled staff"></i><i class="full" title="CC1.5, full: People are held accountable for their control duties"></i><i class="full" title="CC2.2, full: Objectives and duties are explained to staff"></i><i class="full" title="CC3.1, full: Clear objectives so risks can be identified"></i><i class="full" title="CC3.2, full: Finding and analysing risks to those objectives"></i><i class="full" title="CC4.1, full: Regularly checking that controls work"></i><i class="full" title="CC4.2, full: Reporting control weaknesses and fixing them"></i><i class="full" title="CC5.1, full: Choosing controls that reduce the risks"></i><i class="full" title="CC5.2, full: Controls over IT systems"></i><i class="full" title="CC5.3, full: Controls put in place through policies and procedures"></i><i class="full" title="CC6.1, full: Technical access protection for systems and data"></i><i class="full" title="CC6.2, full: Creating and approving user accounts before access"></i><i class="full" title="CC6.3, full: Changing and removing access by role, with separation of duties"></i><i class="full" title="CC6.4, full: Physical access limited to approved people"></i><i class="full" title="CC6.5, full: Safe disposal of equipment and data"></i><i class="full" title="CC6.6, full: Protection against attacks from outside"></i><i class="full" title="CC6.7, full: Controlling how data is sent, moved or taken out"></i><i class="full" title="CC6.8, full: Stopping or detecting malicious or unapproved software"></i><i class="full" title="CC7.1, full: Detecting configuration changes and new vulnerabilities"></i><i class="full" title="CC7.2, full: Watching systems for unusual behaviour"></i><i class="full" title="CC7.3, full: Analysing security events"></i><i class="full" title="CC7.4, full: Handling security incidents"></i><i class="full" title="CC7.5, full: Recovering after security incidents"></i><i class="full" title="CC8.1, full: Approving, testing and deploying changes in a controlled way"></i><i class="full" title="CC9.2, full: Managing risks from suppliers and partners"></i><i class="full" title="A1.1, full: Planning capacity to meet availability promises"></i><i class="full" title="A1.2, full: Backups, recovery setup and protection of the environment"></i><i class="full" title="A1.3, full: Testing the recovery plan"></i><i class="full" title="C1.1, full: Identifying and protecting confidential information"></i><i class="full" title="C1.2, full: Disposing of confidential information safely"></i><i class="partial" title="CC1.1, partial: Leadership sets and follows ethical standards"></i><i class="partial" title="CC1.2, partial: A board or committee oversees controls independently from management"></i><i class="partial" title="CC2.1, partial: Good, reliable information is used to run controls"></i><i class="partial" title="CC2.3, partial: Communicating with customers, suppliers and other outside parties"></i><i class="partial" title="CC3.4, partial: Spotting and assessing major changes"></i><i class="partial" title="CC9.1, partial: Reducing the impact of business disruptions"></i><i class="partial" title="P1-P8, partial: Handling personal data: notice, consent, use, retention, access and quality"></i><i class="gap" title="CC3.3, gap: Considering fraud when assessing risks"></i><i class="gap" title="PI1.1-PI1.5, gap: Data processed completely, correctly and on time"></i></div>
+    </div>
+    <figcaption>One square per requirement, 72 in total. A gap is something ISO 27001 does not ask for, so it needs its own process or document.</figcaption>
+    <details><summary>See the numbers</summary><table><thead><tr><th scope="col">Framework</th><th scope="col">Full</th><th scope="col">Partial</th><th scope="col">Gap</th><th scope="col">Total</th></tr></thead><tbody><tr><th scope="row">NIS2</th><td>7</td><td>6</td><td>2</td><td>15</td></tr><tr><th scope="row">DORA</th><td>4</td><td>10</td><td>3</td><td>17</td></tr><tr><th scope="row">SOC 2</th><td>31</td><td>7</td><td>2</td><td>40</td></tr></tbody></table></details>
+    <!-- /chart:coverage -->
+    </figure>
   </div>
+  <div class="feature">
+    <div>
+      <h3><a href="https://github.com/Yahmedd/iso27001-maturity-assessment-sample" rel="noopener">ISO 27001 maturity assessment of a fictional fintech</a></h3>
+      <p>Maturity scoring with a prioritised roadmap, an EBIOS Risk Manager analysis and a business continuity plan.</p>
+      <p class="stack">ISO 27001, EBIOS RM, ISO 22301</p>
+    </div>
+    <figure>
+    <!-- chart:maturity -->
+    <p class="key"><span><i class="dot"></i>Today</span><span><i class="ring"></i>Target</span></p>
+    <div class="dom"><span>Risk</span><svg height="28" aria-hidden="true"><title>Risk: 0.5 today, target 4.0</title><line class="grid" x1="0%" x2="0%" y1="0" y2="100%"/><line class="grid" x1="20%" x2="20%" y1="0" y2="100%"/><line class="grid" x1="40%" x2="40%" y1="0" y2="100%"/><line class="grid" x1="60%" x2="60%" y1="0" y2="100%"/><line class="grid" x1="80%" x2="80%" y1="0" y2="100%"/><line class="grid" x1="100%" x2="100%" y1="0" y2="100%"/><line class="gapline" x1="10%" x2="80%" y1="14" y2="14"/><circle class="target" cx="80%" cy="14" r="5"/><circle class="now" cx="10%" cy="14" r="6"/></svg></div>
+    <div class="dom"><span>Suppliers</span><svg height="28" aria-hidden="true"><title>Suppliers: 1.0 today, target 4.0</title><line class="grid" x1="0%" x2="0%" y1="0" y2="100%"/><line class="grid" x1="20%" x2="20%" y1="0" y2="100%"/><line class="grid" x1="40%" x2="40%" y1="0" y2="100%"/><line class="grid" x1="60%" x2="60%" y1="0" y2="100%"/><line class="grid" x1="80%" x2="80%" y1="0" y2="100%"/><line class="grid" x1="100%" x2="100%" y1="0" y2="100%"/><line class="gapline" x1="20%" x2="80%" y1="14" y2="14"/><circle class="target" cx="80%" cy="14" r="5"/><circle class="now" cx="20%" cy="14" r="6"/></svg></div>
+    <div class="dom"><span>Incidents</span><svg height="28" aria-hidden="true"><title>Incidents: 1.0 today, target 4.0</title><line class="grid" x1="0%" x2="0%" y1="0" y2="100%"/><line class="grid" x1="20%" x2="20%" y1="0" y2="100%"/><line class="grid" x1="40%" x2="40%" y1="0" y2="100%"/><line class="grid" x1="60%" x2="60%" y1="0" y2="100%"/><line class="grid" x1="80%" x2="80%" y1="0" y2="100%"/><line class="grid" x1="100%" x2="100%" y1="0" y2="100%"/><line class="gapline" x1="20%" x2="80%" y1="14" y2="14"/><circle class="target" cx="80%" cy="14" r="5"/><circle class="now" cx="20%" cy="14" r="6"/></svg></div>
+    <div class="dom"><span>Governance</span><svg height="28" aria-hidden="true"><title>Governance: 1.0 today, target 3.7</title><line class="grid" x1="0%" x2="0%" y1="0" y2="100%"/><line class="grid" x1="20%" x2="20%" y1="0" y2="100%"/><line class="grid" x1="40%" x2="40%" y1="0" y2="100%"/><line class="grid" x1="60%" x2="60%" y1="0" y2="100%"/><line class="grid" x1="80%" x2="80%" y1="0" y2="100%"/><line class="grid" x1="100%" x2="100%" y1="0" y2="100%"/><line class="gapline" x1="20%" x2="73.33%" y1="14" y2="14"/><circle class="target" cx="73.33%" cy="14" r="5"/><circle class="now" cx="20%" cy="14" r="6"/></svg></div>
+    <div class="dom"><span>Assets</span><svg height="28" aria-hidden="true"><title>Assets: 1.5 today, target 3.5</title><line class="grid" x1="0%" x2="0%" y1="0" y2="100%"/><line class="grid" x1="20%" x2="20%" y1="0" y2="100%"/><line class="grid" x1="40%" x2="40%" y1="0" y2="100%"/><line class="grid" x1="60%" x2="60%" y1="0" y2="100%"/><line class="grid" x1="80%" x2="80%" y1="0" y2="100%"/><line class="grid" x1="100%" x2="100%" y1="0" y2="100%"/><line class="gapline" x1="30%" x2="70%" y1="14" y2="14"/><circle class="target" cx="70%" cy="14" r="5"/><circle class="now" cx="30%" cy="14" r="6"/></svg></div>
+    <div class="dom"><span>Continuity</span><svg height="28" aria-hidden="true"><title>Continuity: 1.5 today, target 3.5</title><line class="grid" x1="0%" x2="0%" y1="0" y2="100%"/><line class="grid" x1="20%" x2="20%" y1="0" y2="100%"/><line class="grid" x1="40%" x2="40%" y1="0" y2="100%"/><line class="grid" x1="60%" x2="60%" y1="0" y2="100%"/><line class="grid" x1="80%" x2="80%" y1="0" y2="100%"/><line class="grid" x1="100%" x2="100%" y1="0" y2="100%"/><line class="gapline" x1="30%" x2="70%" y1="14" y2="14"/><circle class="target" cx="70%" cy="14" r="5"/><circle class="now" cx="30%" cy="14" r="6"/></svg></div>
+    <div class="dom"><span>People</span><svg height="28" aria-hidden="true"><title>People: 2.0 today, target 4.0</title><line class="grid" x1="0%" x2="0%" y1="0" y2="100%"/><line class="grid" x1="20%" x2="20%" y1="0" y2="100%"/><line class="grid" x1="40%" x2="40%" y1="0" y2="100%"/><line class="grid" x1="60%" x2="60%" y1="0" y2="100%"/><line class="grid" x1="80%" x2="80%" y1="0" y2="100%"/><line class="grid" x1="100%" x2="100%" y1="0" y2="100%"/><line class="gapline" x1="40%" x2="80%" y1="14" y2="14"/><circle class="target" cx="80%" cy="14" r="5"/><circle class="now" cx="40%" cy="14" r="6"/></svg></div>
+    <div class="dom"><span>Identity and access</span><svg height="28" aria-hidden="true"><title>Identity and access: 2.3 today, target 4.3</title><line class="grid" x1="0%" x2="0%" y1="0" y2="100%"/><line class="grid" x1="20%" x2="20%" y1="0" y2="100%"/><line class="grid" x1="40%" x2="40%" y1="0" y2="100%"/><line class="grid" x1="60%" x2="60%" y1="0" y2="100%"/><line class="grid" x1="80%" x2="80%" y1="0" y2="100%"/><line class="grid" x1="100%" x2="100%" y1="0" y2="100%"/><line class="gapline" x1="46.67%" x2="86.67%" y1="14" y2="14"/><circle class="target" cx="86.67%" cy="14" r="5"/><circle class="now" cx="46.67%" cy="14" r="6"/></svg></div>
+    <div class="dom"><span>Operations</span><svg height="28" aria-hidden="true"><title>Operations: 2.3 today, target 4.0</title><line class="grid" x1="0%" x2="0%" y1="0" y2="100%"/><line class="grid" x1="20%" x2="20%" y1="0" y2="100%"/><line class="grid" x1="40%" x2="40%" y1="0" y2="100%"/><line class="grid" x1="60%" x2="60%" y1="0" y2="100%"/><line class="grid" x1="80%" x2="80%" y1="0" y2="100%"/><line class="grid" x1="100%" x2="100%" y1="0" y2="100%"/><line class="gapline" x1="46.67%" x2="80%" y1="14" y2="14"/><circle class="target" cx="80%" cy="14" r="5"/><circle class="now" cx="46.67%" cy="14" r="6"/></svg></div>
+    <div class="dom"><span>Cryptography</span><svg height="28" aria-hidden="true"><title>Cryptography: 3.0 today, target 4.0</title><line class="grid" x1="0%" x2="0%" y1="0" y2="100%"/><line class="grid" x1="20%" x2="20%" y1="0" y2="100%"/><line class="grid" x1="40%" x2="40%" y1="0" y2="100%"/><line class="grid" x1="60%" x2="60%" y1="0" y2="100%"/><line class="grid" x1="80%" x2="80%" y1="0" y2="100%"/><line class="grid" x1="100%" x2="100%" y1="0" y2="100%"/><line class="gapline" x1="60%" x2="80%" y1="14" y2="14"/><circle class="target" cx="80%" cy="14" r="5"/><circle class="now" cx="60%" cy="14" r="6"/></svg></div>
+    <div class="dom"><span>Development</span><svg height="28" aria-hidden="true"><title>Development: 3.0 today, target 4.0</title><line class="grid" x1="0%" x2="0%" y1="0" y2="100%"/><line class="grid" x1="20%" x2="20%" y1="0" y2="100%"/><line class="grid" x1="40%" x2="40%" y1="0" y2="100%"/><line class="grid" x1="60%" x2="60%" y1="0" y2="100%"/><line class="grid" x1="80%" x2="80%" y1="0" y2="100%"/><line class="grid" x1="100%" x2="100%" y1="0" y2="100%"/><line class="gapline" x1="60%" x2="80%" y1="14" y2="14"/><circle class="target" cx="80%" cy="14" r="5"/><circle class="now" cx="60%" cy="14" r="6"/></svg></div>
+    <div class="dom axis" aria-hidden="true"><span></span><svg height="20"><text x="0%" y="14">0</text><text x="20%" y="14">1</text><text x="40%" y="14">2</text><text x="60%" y="14">3</text><text x="80%" y="14">4</text><text x="100%" y="14">5</text></svg></div>
+    <figcaption>Velmora Payments, a fictional company. Maturity from 0 to 5 in 11 domains, widest gap first. Overall score: 1.7.</figcaption>
+    <details><summary>See the numbers</summary><table><thead><tr><th scope="col">Domain</th><th scope="col">Today</th><th scope="col">Target</th></tr></thead><tbody><tr><th scope="row">Risk</th><td>0.5</td><td>4.0</td></tr><tr><th scope="row">Suppliers</th><td>1.0</td><td>4.0</td></tr><tr><th scope="row">Incidents</th><td>1.0</td><td>4.0</td></tr><tr><th scope="row">Governance</th><td>1.0</td><td>3.7</td></tr><tr><th scope="row">Assets</th><td>1.5</td><td>3.5</td></tr><tr><th scope="row">Continuity</th><td>1.5</td><td>3.5</td></tr><tr><th scope="row">People</th><td>2.0</td><td>4.0</td></tr><tr><th scope="row">Identity and access</th><td>2.3</td><td>4.3</td></tr><tr><th scope="row">Operations</th><td>2.3</td><td>4.0</td></tr><tr><th scope="row">Cryptography</th><td>3.0</td><td>4.0</td></tr><tr><th scope="row">Development</th><td>3.0</td><td>4.0</td></tr></tbody></table></details>
+    <!-- /chart:maturity -->
+    </figure>
+  </div>
+  <div class="shots">
+    <figure><a href="demo/grc-dashboard.html"><picture><source media="(max-width:520px)" srcset="img/grc-dashboard-phone.png" width="780" height="954"><img src="img/grc-dashboard.png" width="1400" height="924" loading="lazy" alt="Client dashboard of a fictional company with its ISO 27001, GDPR and ISO 42001 progress"></picture></a>
+      <figcaption><h3><a href="https://github.com/Yahmedd/grc-consultant-assistant" rel="noopener">GRC consultant assistant</a></h3><p>My working tool, one private folder per client. It scores ISO 27001 gaps, drafts the ISMS documents and the Statement of Applicability, checks readiness for the certification audit, builds the BIA and continuity plans, and ranks scan findings by what attackers already exploit. It also keeps a register of the client's AI agents and checks who owns each one, what it can access and how it could leak data.</p><p>The picture is its dashboard for a fictional client. Select it to open the live demo.</p>
+      <p class="stack"><a href="demo/grc-dashboard.html">Dashboard in English</a><a href="demo/grc-dashboard-fr.html" hreflang="fr">Tableau de bord en français</a><a href="https://github.com/Yahmedd/grc-consultant-assistant/blob/main/workspaces/brightlane/output/agents_report.md" rel="noopener">AI agent report</a></p></figcaption></figure>
+    <figure><a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener"><picture><source media="(max-width:520px)" srcset="img/detection-tests-phone.png" width="780" height="872"><img src="img/detection-tests.png" width="1000" height="660" loading="lazy" alt="Terminal: 19 of 19 custom Suricata rules fire on their attack traffic"></picture></a>
+      <figcaption><h3><a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener">SOC as code and GRC</a></h3><p>SOC lab deployed with Terraform and Ansible. Each detection is mapped to MITRE ATT&amp;CK and to the ISO 27001 control it supports, with incident playbooks.</p><p>The picture shows its 19 custom network rules, tested against generated attack traffic on every change. All 19 fire.</p>
+      <p class="stack">Wazuh, Suricata, Terraform, Ansible</p></figcaption></figure>
+  </div>
+  <h3 class="more">More projects</h3>
   <ul class="projects">
-    <li>
-      <div>
-        <h3><a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener">SOC as code and GRC</a></h3>
-        <p>SOC lab deployed with Terraform and Ansible. Each detection is mapped to MITRE ATT&amp;CK and to the ISO 27001 control it supports, with incident playbooks.</p>
-        <p class="stack">Wazuh, Suricata, Terraform, Ansible</p>
-      </div>
-      <p class="result"><b>19 of 19</b>network rules fire on their attack traffic</p>
-    </li>
     <li>
       <div>
         <h3><a href="https://github.com/Yahmedd/grc-questionnaire-agent" rel="noopener">Security questionnaire agent</a></h3>
@@ -209,35 +304,11 @@ footer{padding:24px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     </li>
     <li>
       <div>
-        <h3><a href="https://github.com/Yahmedd/grc-consultant-assistant" rel="noopener">GRC consultant assistant</a></h3>
-        <p>My working tool, one private folder per client. It scores ISO 27001 gaps, drafts the ISMS documents and the Statement of Applicability, checks readiness for the certification audit, builds the BIA and continuity plans, and ranks scan findings by what attackers already exploit. It also keeps a register of the client's AI agents and checks who owns each one, what it can access and how it could leak data.</p>
-        <p class="stack"><a href="demo/grc-dashboard.html">Dashboard in English</a><a href="demo/grc-dashboard-fr.html" hreflang="fr">Tableau de bord en français</a><a href="https://github.com/Yahmedd/grc-consultant-assistant/blob/main/workspaces/brightlane/output/agents_report.md" rel="noopener">AI agent report</a></p>
-      </div>
-      <p class="result"><b>Live demo</b>a full client dashboard, fictional client</p>
-    </li>
-    <li>
-      <div>
         <h3><a href="https://github.com/Yahmedd/third-party-security-assessment-sample" rel="noopener">Third-party security assessment</a></h3>
         <p>Supplier review for a fictional fintech: tiering by critical function, a questionnaire mapped to ISO 27001 and DORA, and an ISO 27005 risk register.</p>
         <p class="stack">TPRM, DORA, ISO 27005</p>
       </div>
       <p class="result"><b>75%</b>supplier score, approved with conditions</p>
-    </li>
-    <li>
-      <div>
-        <h3><a href="https://github.com/Yahmedd/nis2-dora-iso27001-mapping" rel="noopener">NIS2, DORA and SOC 2 to ISO 27001</a></h3>
-        <p>Crosswalk of EU regulations and SOC 2 to ISO 27001:2022, with coverage ratings and the gaps an ISMS must close.</p>
-        <p class="stack">NIS2, DORA, SOC 2</p>
-      </div>
-      <p class="result"><b>72</b>requirements mapped to controls</p>
-    </li>
-    <li>
-      <div>
-        <h3><a href="https://github.com/Yahmedd/iso27001-maturity-assessment-sample" rel="noopener">ISO 27001 maturity assessment</a></h3>
-        <p>Assessment of a fictional fintech: maturity scoring, EBIOS Risk Manager analysis and a business continuity plan.</p>
-        <p class="stack">ISO 27001, EBIOS RM, ISO 22301</p>
-      </div>
-      <p class="result"><b>1.7 of 5</b>overall maturity, with a prioritised roadmap</p>
     </li>
     <li>
       <div>
