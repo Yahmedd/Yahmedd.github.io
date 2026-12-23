@@ -8,6 +8,8 @@
 <meta property="og:title" content="Ahmed Mejbri | Security Engineer">
 <meta property="og:description" content="ISO 27001 GRC, infrastructure security and DevSecOps.">
 <meta property="og:url" content="https://ahmedmejbri.me">
+<meta property="og:image" content="https://ahmedmejbri.me/img/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 7v8c0 7.5 5.1 13.4 12 15 6.9-1.6 12-7.5 12-15V7z' fill='%2314b8a6'/%3E%3C/svg%3E">
@@ -78,6 +80,9 @@ h2{font-size:1.7rem;margin:0 0 26px;letter-spacing:-.02em}
 .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
 .card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;color:var(--text);transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
 .card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 10px 30px -18px rgba(13,148,136,.6);text-decoration:none}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:24px}
+.shots figure{margin:0}.shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
+.shots figcaption{margin-top:8px;color:var(--muted);font-size:.9rem}
 .card h3{margin:0 0 8px;font-size:1.05rem}
 .card p{margin:0 0 14px;color:var(--muted);font-size:.95rem;flex:1}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
@@ -185,10 +190,14 @@ footer{padding:32px 0 40px;text-align:center;color:var(--muted);font-size:.85rem
 <section id="projects">
   <p class="label">Portfolio</p>
   <h2>Projects</h2>
-  <div class="projects">
+  <div class="shots">
+      <figure><a href="demo/grc-dashboard.html"><img src="img/grc-dashboard.png" width="1000" height="660" loading="lazy" alt="Client dashboard with ISO 27001 readiness and progress over time"></a><figcaption>Client dashboard from the GRC assistant (fictional client). Open the live demo.</figcaption></figure>
+      <figure><a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener"><img src="img/detection-tests.png" width="1000" height="660" loading="lazy" alt="Terminal: 19 of 19 custom Suricata rules fire on their attack traffic"></a><figcaption>All 19 custom network rules of the SOC lab tested against generated attack traffic.</figcaption></figure>
+    </div>
+    <div class="projects">
     <a class="card" href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener">
       <h3>SOC as code + GRC</h3>
-      <p>SOC lab deployed with Terraform and Ansible. Each detection is mapped to MITRE ATT&amp;CK and to the ISO 27001 control it proves, with incident playbooks.</p>
+      <p>SOC lab deployed with Terraform and Ansible. Each detection is mapped to MITRE ATT&amp;CK and to the ISO 27001 control it proves, with incident playbooks. The 19 network rules are tested automatically on every change.</p>
       <div class="tags"><span>Wazuh</span><span>MITRE ATT&amp;CK</span><span>ISO 27001</span><span>Ansible</span></div>
       <div class="repo">view repo →</div>
     </a>
@@ -236,7 +245,7 @@ footer{padding:32px 0 40px;text-align:center;color:var(--muted);font-size:.85rem
     </a>
     <a class="card" href="https://github.com/Yahmedd/aws-cloud-security-lab" rel="noopener">
       <h3>AWS cloud security lab</h3>
-      <p>Segmented AWS environment with least-privilege IAM, WAF and central monitoring, tested with attack simulations.</p>
+      <p>Segmented AWS environment with least-privilege IAM, WAF and central monitoring. The WAF blocked 523 of 730 requests in one day, from our attack tests and internet scanners.</p>
       <div class="tags"><span>AWS</span><span>IAM</span><span>WAF</span></div>
       <div class="repo">view repo →</div>
     </a>
@@ -257,6 +266,7 @@ footer{padding:32px 0 40px;text-align:center;color:var(--muted);font-size:.85rem
       <ul class="list">
         <li><strong>eJPT, Junior Penetration Tester</strong><span>INE</span></li>
         <li><strong>Cloud Security Foundations</strong><span>AWS Academy Graduate</span></li>
+        <li><strong>Get started with identities and access using Microsoft Entra</strong><span>Microsoft Applied Skills</span></li>
         <li><strong>L'atelier RGPD (GDPR), modules 1–4</strong><span>CNIL</span></li>
         <li><strong>ISO/IEC 27001 ISMS</strong><span>Course</span></li>
       </ul>
