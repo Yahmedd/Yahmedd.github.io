@@ -38,7 +38,7 @@
   <div>
     <h1>[[I secure systems and build the evidence that proves it||Je sécurise les systèmes et je prépare les preuves qui le montrent]]</h1>
     <p class="lead">[[I work on both sides of security: ISO 27001, NIS2 and DORA for compliance, and Linux, cloud and containers for the technical side. I also build tools to keep AI agents under control.||Je travaille des deux côtés de la sécurité : ISO 27001, NIS2 et DORA pour la conformité, Linux, cloud et conteneurs pour la technique. Je construis aussi des outils pour garder la maîtrise des agents d'IA.]]</p>
-    <div class="actions"><a class="btn" href="mailto:mejbriahmed10@gmail.com">[[Email me||M'écrire]]</a><a href="#assistant">[[Watch the 40-second demo||Voir la démo de 40 secondes]]</a><a href="https://www.linkedin.com/in/ahmedmejbri" rel="noopener">LinkedIn</a></div>
+    <div class="actions"><a class="btn" href="mailto:mejbriahmed10@gmail.com">[[Email me||M'écrire]]</a><a href="#assistant">[[Watch the one-minute demo||Voir la démo d'une minute]]</a><a href="https://www.linkedin.com/in/ahmedmejbri" rel="noopener">LinkedIn</a></div>
   </div>
   <div class="card">
     <div class="id"><img src="{{root}}img/ahmed-mejbri.jpg" width="307" height="377" alt="[[Portrait of Ahmed Mejbri||Portrait d'Ahmed Mejbri]]"><div><b>Ahmed Mejbri</b><span>[[Security engineer, technical and GRC||Ingénieur sécurité, technique et GRC]]</span></div></div>
@@ -57,8 +57,8 @@
   <h2>[[The GRC assistant I built||L'assistant GRC que j'ai construit]]</h2>
   <p class="intro">[[Customers, auditors and regulators ask a company the same security questions in different formats. My assistant keeps the answers and their evidence in one place, and shows what is still missing.||Clients, auditeurs et autorités posent à une entreprise les mêmes questions de sécurité, sous des formats différents. Mon assistant garde les réponses et leurs preuves au même endroit, et montre ce qui manque encore.]]</p>
   <figure class="film">
-    <video controls playsinline preload="none" width="1280" height="720" poster="{{root}}img/video-poster-{{lang}}.jpg" aria-label="[[40-second tour of the client dashboard, no sound||Visite du tableau de bord client en 40 secondes, sans son]]"><source src="{{root}}video/grc-assistant-{{lang}}.mp4" type="video/mp4"><a href="{{root}}video/grc-assistant-{{lang}}.mp4">[[Download the video||Télécharger la vidéo]]</a></video>
-    <figcaption><span>[[The client dashboard in 40 seconds, no sound. Fictional company, demo data.||Le tableau de bord client en 40 secondes, sans son. Entreprise fictive, données de démonstration.]]</span><span><a href="{{root}}demo/grc-dashboard[[||-fr]].html">[[Open the live demo||Ouvrir la démo]]</a><a href="https://github.com/Yahmedd/grc-consultant-assistant" rel="noopener">[[See the code||Voir le code]]</a></span></figcaption>
+    <video controls playsinline preload="none" width="1280" height="720" poster="{{root}}img/video-poster-{{lang}}.jpg" aria-label="[[One-minute narrated tour of the client dashboard, with captions||Visite commentée du tableau de bord client en une minute, avec sous-titres]]"><source src="{{root}}video/grc-assistant-{{lang}}.mp4" type="video/mp4"><a href="{{root}}video/grc-assistant-{{lang}}.mp4">[[Download the video||Télécharger la vidéo]]</a></video>
+    <figcaption><span>[[The client dashboard in one minute, with voice and captions. Fictional company, demo data.||Le tableau de bord client en une minute, avec voix et sous-titres. Entreprise fictive, données de démonstration.]]</span><span><a href="{{root}}demo/grc-dashboard[[||-fr]].html">[[Open the live demo||Ouvrir la démo]]</a><a href="https://github.com/Yahmedd/grc-consultant-assistant" rel="noopener">[[See the code||Voir le code]]</a></span></figcaption>
   </figure>
   <ol class="flow">
     <li><b>[[You answer 26 questions||Vous répondez à 26 questions]]</b>[[A short Excel file: activity, size, customers, data, use of AI||Un fichier Excel court : activité, taille, clients, données, usage de l'IA]]</li>
@@ -97,7 +97,7 @@
   <article class="job">
     <p class="when"><b>2026</b>Tunis</p>
     <div class="body"><h3>[[Cybersecurity Engineer, final-year project||Ingénieur cybersécurité, projet de fin d'études]]</h3><p class="muted">Be Wireless Solutions</p>
-    <p>[[SOC-as-Code environment built with Terraform and Ansible (Wazuh, Suricata, MISP, TheHive, Velociraptor), detections tuned to MITRE ATT&amp;CK.||Environnement SOC-as-Code construit avec Terraform et Ansible (Wazuh, Suricata, MISP, TheHive, Velociraptor), détections alignées sur MITRE ATT&amp;CK.]]</p></div>
+    <p>[[Designed, deployed and tuned a security monitoring platform of 11 tools on the company's test server, with Terraform and Ansible (Wazuh, Suricata, MISP, TheHive, Velociraptor). Detections are mapped to MITRE ATT&amp;CK. <a href="#monitoring">See the project</a>||Conception, déploiement et réglage d'une plateforme de supervision de sécurité de 11 outils sur le serveur de test de l'entreprise, avec Terraform et Ansible (Wazuh, Suricata, MISP, TheHive, Velociraptor). Détections reliées à MITRE ATT&amp;CK. <a href="#monitoring">Voir le projet</a>]]</p></div>
   </article>
   <article class="job">
     <p class="when"><b>[[2023 to 2025||2023 à 2025]]</b></p>
@@ -108,6 +108,18 @@
 
 <section class="work" id="projects"><div class="wrap">
   <h2>[[Projects, and what each one shows||Projets, et ce que chacun montre]]</h2>
+  <div class="feature" id="monitoring">
+    <div>
+      <h3><a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener">[[A security monitoring platform, run inside a real company||Une plateforme de supervision de sécurité, dans une vraie entreprise]]</a></h3>
+      <p>[[I designed it for my final-year project at Be Wireless Solutions and ran it on the company's test server, in a real company environment. It spots an attack, opens a case, adds threat intelligence and collects the evidence. The whole platform is written as code, so it can be rebuilt from scratch.||Je l'ai conçue pour mon projet de fin d'études chez Be Wireless Solutions, puis je l'ai fait tourner sur le serveur de test de l'entreprise, en environnement réel. Elle repère une attaque, ouvre un dossier, ajoute le renseignement sur la menace et collecte les preuves. Toute la plateforme est écrite en code : on peut la reconstruire de zéro.]]</p>
+      <p class="stack">Wazuh, Suricata, TheHive, MISP, Terraform, Ansible</p>
+    </div>
+    <figure>
+      <dl class="nums"><div><dt>[[tools working together||outils qui travaillent ensemble]]</dt><dd>11</dd></div><div><dt>[[alerts an hour after tuning, down from about 50||alertes par heure après réglage, contre environ 50]]</dt><dd>≤ 10</dd></div><div><dt>[[to detect the attacks I launched to test it||pour détecter les attaques que j'ai lancées pour la tester]]</dt><dd>&lt; 2 min</dd></div></dl>
+      <a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener"><picture><source media="(max-width:520px)" srcset="{{root}}img/detection-tests-phone.png" width="780" height="872"><img src="{{root}}img/detection-tests.png" width="1000" height="660" loading="lazy" alt="[[Terminal: 19 of 19 custom network rules fire on their attack traffic||Terminal : 19 règles réseau sur 19 se déclenchent sur leur trafic d'attaque]]"></picture></a>
+      <figcaption>[[The public version, tested on attack traffic I generate: all 19 custom network rules fire. Each detection is linked to the ISO 27001 control it supports.||La version publique, testée sur du trafic d'attaque que je génère : les 19 règles réseau se déclenchent. Chaque détection est reliée à la mesure ISO 27001 qu'elle appuie.]]</figcaption>
+    </figure>
+  </div>
   <div class="feature">
     <div>
       <h3><a href="https://github.com/Yahmedd/nis2-dora-iso27001-mapping" rel="noopener">[[How far ISO 27001 takes you with NIS2, DORA and SOC 2||Jusqu'où l'ISO 27001 vous mène pour NIS2, DORA et SOC 2]]</a></h3>
@@ -128,13 +140,13 @@
 {{maturity}}
     </figure>
   </div>
-  <div class="shots">
-    <figure><a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener"><picture><source media="(max-width:520px)" srcset="{{root}}img/detection-tests-phone.png" width="780" height="872"><img src="{{root}}img/detection-tests.png" width="1000" height="660" loading="lazy" alt="[[Terminal: 19 of 19 custom network rules fire on their attack traffic||Terminal : 19 règles réseau sur 19 se déclenchent sur leur trafic d'attaque]]"></picture></a>
-      <figcaption><h3><a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener">[[Security monitoring as code||Supervision de sécurité sous forme de code]]</a></h3><p>[[A lab deployed with Terraform and Ansible. Each detection is mapped to MITRE ATT&amp;CK and to the ISO 27001 control it supports. The picture shows its 19 custom network rules, tested on attack traffic I generate. All 19 fire.||Un lab déployé avec Terraform et Ansible. Chaque détection est reliée à MITRE ATT&amp;CK et à la mesure ISO 27001 qu'elle appuie. L'image montre ses 19 règles réseau, testées sur du trafic d'attaque que je génère. Les 19 se déclenchent.]]</p>
-      <p class="stack">Wazuh, Suricata, Terraform, Ansible</p></figcaption></figure>
-    <figure><div class="plot">{{firewall}}</div>
-      <figcaption><h3><a href="https://github.com/Yahmedd/aws-cloud-security-lab" rel="noopener">[[AWS cloud security lab||Lab de sécurité cloud AWS]]</a></h3><p>[[One square per web request over 24 hours: the firewall blocked 523 (filled) and let 207 through. The traffic is our own attack tests plus scanners from the internet, on 27 November 2025.||Un carré par requête web sur 24 heures : le pare-feu en a bloqué 523 (pleins) et laissé passer 207. Le trafic vient de nos propres tests d'attaque et de scanners d'internet, le 27 novembre 2025.]]</p>
-      <p class="stack">AWS, IAM, WAF</p></figcaption></figure>
+  <div class="feature">
+    <div>
+      <h3><a href="https://github.com/Yahmedd/aws-cloud-security-lab" rel="noopener">[[AWS cloud security lab||Lab de sécurité cloud AWS]]</a></h3>
+      <p>[[One square per web request over 24 hours: the firewall blocked 523 (filled) and let 207 through. The traffic is our own attack tests plus scanners from the internet, on 27 November 2025.||Un carré par requête web sur 24 heures : le pare-feu en a bloqué 523 (pleins) et laissé passer 207. Le trafic vient de nos propres tests d'attaque et de scanners d'internet, le 27 novembre 2025.]]</p>
+      <p class="stack">AWS, IAM, WAF</p>
+    </div>
+    <figure><div class="plot">{{firewall}}</div></figure>
   </div>
   <h3 class="more">[[More projects||Autres projets]]</h3>
   <ul class="projects">

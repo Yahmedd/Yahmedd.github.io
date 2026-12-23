@@ -136,14 +136,14 @@ table{border-collapse:collapse;width:100%;margin-top:4px;font-variant-numeric:ta
 th,td{padding:8px 0;border-top:1px solid var(--line);text-align:right;font-weight:400}
 th:first-child{text-align:left}thead th{border:0;color:var(--muted)}
 
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:72px}
-.shots img{display:block;width:100%;height:auto;border-radius:12px}
-.shots .plot{display:grid;place-items:center;aspect-ratio:1000/660;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:24px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:32px}
+.nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end;border-top:2px solid var(--accent);padding-top:12px}
+.nums dd{font-size:32px;line-height:40px;font-weight:500;letter-spacing:-.02em;white-space:nowrap}
+.nums dt{color:var(--second);font-size:14px;line-height:20px;margin-top:4px}
+.feature img{display:block;width:100%;height:auto;border-radius:12px}
+.feature .plot{display:grid;place-items:center;aspect-ratio:16/9;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:24px}
 .plot svg{display:block;height:100%;width:100%;max-height:300px}
 .plot .hit{fill:var(--accent)}.plot .ok{fill:none;stroke:var(--muted);stroke-width:1.25}
-.shots h3{margin-top:20px}
-.shots figcaption p{margin-top:8px;color:var(--second);font-size:15px;line-height:24px;max-width:32rem}
-.shots figcaption .stack{color:var(--muted);font-size:14px;line-height:20px;margin-top:12px}
 .projects{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
 .projects li{padding:24px 0;border-top:1px solid var(--line)}
 .projects h4{font-size:18px;line-height:28px}
@@ -171,7 +171,7 @@ footer .wrap{padding-left:0;padding-right:0}
   section{padding:64px 0}h2{font-size:30px}.intro{margin-bottom:32px}.exp h2,.work h2{margin-bottom:32px}
   .hero{grid-template-columns:minmax(0,1fr);gap:40px;min-height:0;padding-top:40px;padding-bottom:56px}
   .hero h1{font-size:36px}
-  .feature,.shots,.job,.offers,.projects,.can,.two .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+  .feature,.job,.offers,.projects,.can,.two .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
   .feature{margin-bottom:64px}.two .wrap{gap:56px}.can{gap:28px}
   .flow{grid-template-columns:minmax(0,1fr);gap:0;margin:48px 0}
   .flow li{border-top:0;border-left:2px solid var(--accent);padding:0 0 24px 20px}
@@ -181,11 +181,11 @@ footer .wrap{padding-left:0;padding-right:0}
   .top nav{gap:18px}.top nav a{font-size:14px}.top nav .lang{padding-left:18px}
   .top nav .wide{display:none}
 }
-@media (max-width:520px){.card{padding:20px}.id img{width:88px;height:108px}.facts div{grid-template-columns:88px minmax(0,1fr)}}
+@media (max-width:520px){.nums{gap:12px}.nums dd{font-size:24px;line-height:32px}.card{padding:20px}.id img{width:88px;height:108px}.facts div{grid-template-columns:88px minmax(0,1fr)}}
 @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
   .plot .hit{animation:fill linear both;animation-timeline:view();animation-range:entry 30% cover 45%}
   .cells{animation:wipe linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
 }}
 @keyframes fill{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
 @keyframes wipe{from{clip-path:inset(-3px 100% -3px -3px)}to{clip-path:inset(-3px)}}
-@media print{.top,.film video,.shots img,.plot,.offer svg,.skip{display:none}.hero{min-height:0;padding:0}section{padding:24px 0}.band{--bg:#fff;--text:#16201d;--second:#4a5652;--muted:#63706b;--accent:#0f766e;--line:#ddd}.plot .hit,.cells{animation:none}}
+@media print{.top,.film video,.feature img,.plot,.offer svg,.skip{display:none}.hero{min-height:0;padding:0}section{padding:24px 0}.band{--bg:#fff;--text:#16201d;--second:#4a5652;--muted:#63706b;--accent:#0f766e;--line:#ddd}.plot .hit,.cells{animation:none}}
