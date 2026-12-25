@@ -21,10 +21,10 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="[[Ahmed Mejbri, security engineer||Ahmed Mejbri, ingénieur sécurité]]">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 7v8c0 7.5 5.1 13.4 12 15 6.9-1.6 12-7.5 12-15V7z' fill='%230f766e'/%3E%3C/svg%3E">
-<meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme:light)">
-<meta name="theme-color" content="#0f1312" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 7v8c0 7.5 5.1 13.4 12 15 6.9-1.6 12-7.5 12-15V7z' fill='%23071116'/%3E%3Cpath d='m10 16 4 4 8-9' fill='none' stroke='%2312f5a0' stroke-width='3'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#071116">
 <link rel="preload" href="{{root}}fonts/google-sans-flex.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="{{root}}img/hero.webp" type="image/webp" media="(min-width:861px)">
 <style>{{style}}</style>
 </head>
 <body>
@@ -34,49 +34,73 @@
   <nav aria-label="[[Sections||Rubriques]]"><a class="wide" href="#assistant">[[GRC assistant||Assistant GRC]]</a><a class="wide" href="#experience">[[Experience||Expérience]]</a><a href="#projects">[[Projects||Projets]]</a><a href="#services">Services</a><a class="wide" href="#contact">Contact</a><a class="lang" href="[[fr/||../]]" hreflang="[[fr||en]]" lang="[[fr||en]]">[[Français||English]]</a></nav>
 </div></div>
 
-<header class="hero wrap" id="top">
-  <div>
+<header class="hero" id="top">
+  <picture><source media="(max-width:860px)" srcset="{{root}}img/hero-phone.webp" width="1100" height="940"><img class="scene" src="{{root}}img/hero.webp" width="2400" height="1300" fetchpriority="high" alt="[[A row of server modules and compliance binders standing side by side, with the ISO 27001 binder pulled forward||Une rangée de modules serveurs et de classeurs de conformité côte à côte, le classeur ISO 27001 sorti vers l'avant]]"></picture>
+  <div class="wrap">
     <h1>[[I secure systems and build the evidence that proves it||Je sécurise les systèmes et je prépare les preuves qui le montrent]]</h1>
-    <p class="lead">[[I work on both sides of security: ISO 27001, NIS2 and DORA for compliance, and Linux, cloud and containers for the technical side. I also build tools to keep AI agents under control.||Je travaille des deux côtés de la sécurité : ISO 27001, NIS2 et DORA pour la conformité, Linux, cloud et conteneurs pour la technique. Je construis aussi des outils pour garder la maîtrise des agents d'IA.]]</p>
-    <div class="actions"><a class="btn" href="mailto:mejbriahmed10@gmail.com">[[Email me||M'écrire]]</a><a href="Ahmed_Mejbri_CV.pdf">CV (PDF)</a><a href="#assistant">[[Watch the one-minute demo||Voir la démo d'une minute]]</a><a href="https://www.linkedin.com/in/ahmedmejbri" rel="noopener">LinkedIn</a></div>
-  </div>
-  <div class="card">
-    <div class="id"><img src="{{root}}img/ahmed-mejbri.jpg" width="307" height="377" alt="[[Portrait of Ahmed Mejbri||Portrait d'Ahmed Mejbri]]"><div><b>Ahmed Mejbri</b><span>[[Security engineer, technical and GRC||Ingénieur sécurité, technique et GRC]]</span></div></div>
-    <dl class="facts">
-      <div><dt>[[Open to||Ouvert à]]</dt><dd>[[A permanent role in security or GRC, and freelance missions||Un CDI en sécurité ou GRC, et des missions freelance]]</dd></div>
-      <div><dt>[[Based in||Basé à]]</dt><dd>[[Tunis. Remote, open to relocation||Tunis. À distance, mobile]]</dd></div>
-      <div><dt>[[Languages||Langues]]</dt><dd>[[English (fluent), French (B2), Arabic (native)||Français (B2), anglais (courant), arabe (langue maternelle)]]</dd></div>
-      <div><dt>[[Degree||Diplôme]]</dt><dd>[[Engineering degree, TEK-UP 2026. Ranked 1st of 32 in the final year||Diplôme d'ingénieur, TEK-UP 2026. 1er sur 32 en dernière année]]</dd></div>
-      <div><dt>[[Credentials||Certificats]]</dt><dd>[[eJPT certification. Microsoft Entra and AWS Academy badges||Certification eJPT. Badges Microsoft Entra et AWS Academy]]</dd></div>
-    </dl>
+    <p class="lead">[[ISO 27001, NIS2 and DORA for compliance. Linux, cloud and containers for the technical side. And tools that keep AI agents under control.||ISO 27001, NIS2 et DORA pour la conformité. Linux, cloud et conteneurs pour la technique. Et des outils pour garder la maîtrise des agents d'IA.]]</p>
+    <div class="actions"><a class="btn" href="mailto:mejbriahmed10@gmail.com">[[Email me||M'écrire]]</a><a class="btn ghost" href="Ahmed_Mejbri_CV.pdf">[[Download my CV||Télécharger mon CV]]</a></div>
   </div>
 </header>
 
 <main id="main">
-<section class="band" id="assistant"><div class="wrap">
-  <h2>[[The GRC assistant I built||L'assistant GRC que j'ai construit]]</h2>
-  <p class="intro">[[Customers, auditors and regulators ask a company the same security questions in different formats. My assistant keeps the answers and their evidence in one place, and shows what is still missing.||Clients, auditeurs et autorités posent à une entreprise les mêmes questions de sécurité, sous des formats différents. Mon assistant garde les réponses et leurs preuves au même endroit, et montre ce qui manque encore.]]</p>
-  <figure class="film">
-    <video controls playsinline preload="none" width="1280" height="720" poster="{{root}}img/video-poster-{{lang}}.jpg" aria-label="[[One-minute narrated tour of the client dashboard, with captions||Visite commentée du tableau de bord client en une minute, avec sous-titres]]"><source src="{{root}}video/grc-assistant-{{lang}}.mp4" type="video/mp4"><a href="{{root}}video/grc-assistant-{{lang}}.mp4">[[Download the video||Télécharger la vidéo]]</a></video>
-    <figcaption><span>[[The client dashboard in one minute, with voice and captions. Fictional company, demo data.||Le tableau de bord client en une minute, avec voix et sous-titres. Entreprise fictive, données de démonstration.]]</span><span><a href="{{root}}demo/grc-dashboard[[||-fr]].html">[[Open the live demo||Ouvrir la démo]]</a><a href="https://github.com/Yahmedd/grc-consultant-assistant" rel="noopener">[[See the code||Voir le code]]</a></span></figcaption>
-  </figure>
+<section class="about night" aria-label="[[About me||À propos]]"><div class="wrap">
+  <div class="photo"><img src="{{root}}img/ahmed-mejbri.webp" width="720" height="884" alt="[[Portrait of Ahmed Mejbri||Portrait d'Ahmed Mejbri]]"></div>
+  <div>
+    <p class="big"><b>Ahmed Mejbri.</b> [[Security engineer, on the technical side and the GRC side.||Ingénieur sécurité, côté technique et côté GRC.]]</p>
+    <dl class="facts">
+      <div><dt>[[Open to||Ouvert à]]</dt><dd>[[A permanent role in security or GRC, and freelance missions||Un CDI en sécurité ou GRC, et des missions freelance]]</dd></div>
+      <div><dt>[[Based in||Basé à]]</dt><dd>[[Tunis. Remote, open to relocation||Tunis. À distance, mobile]]</dd></div>
+      <div><dt>[[Degree||Diplôme]]</dt><dd>[[Engineering degree, TEK-UP 2026. Ranked 1st of 32 in the final year||Diplôme d'ingénieur, TEK-UP 2026. 1er sur 32 en dernière année]]</dd></div>
+      <div><dt>[[Credentials||Certificats]]</dt><dd>[[eJPT certification. Microsoft Entra and AWS Academy badges||Certification eJPT. Badges Microsoft Entra et AWS Academy]]</dd></div>
+      <div><dt>[[Languages||Langues]]</dt><dd>[[English (fluent), French (B2), Arabic (native)||Français (B2), anglais (courant), arabe (langue maternelle)]]</dd></div>
+      <div><dt>[[Profiles||Profils]]</dt><dd><a href="https://www.linkedin.com/in/ahmedmejbri" rel="noopener">LinkedIn</a>, <a href="https://github.com/Yahmedd" rel="noopener">GitHub</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="assist night" id="assistant"><div class="wrap">
+  <h2 class="split">[[The GRC assistant I built.||L'assistant GRC que j'ai construit.]] <span>[[Customers, auditors and regulators ask the same security questions in different formats. It keeps the answers and their evidence in one place, and shows what is still missing.||Clients, auditeurs et autorités posent les mêmes questions de sécurité sous des formats différents. Il garde les réponses et leurs preuves au même endroit, et montre ce qui manque encore.]]</span></h2>
+  <div class="bento">
+    <figure class="tile ink film">
+      <video controls playsinline preload="none" width="1280" height="720" poster="{{root}}img/video-poster-{{lang}}.jpg" aria-label="[[One-minute narrated tour of the client dashboard, with captions||Visite commentée du tableau de bord client en une minute, avec sous-titres]]"><source src="{{root}}video/grc-assistant-{{lang}}.mp4" type="video/mp4"><a href="{{root}}video/grc-assistant-{{lang}}.mp4">[[Download the video||Télécharger la vidéo]]</a></video>
+      <figcaption><span>[[The client dashboard in one minute, with voice and captions||Le tableau de bord client en une minute, avec voix et sous-titres]]</span><span><a href="{{root}}demo/grc-dashboard[[||-fr]].html">[[Open the live demo||Ouvrir la démo]]</a><a href="https://github.com/Yahmedd/grc-consultant-assistant" rel="noopener">[[See the code||Voir le code]]</a></span></figcaption>
+    </figure>
+    <div class="tile neon iso">
+      <h3>[[Where you stand on ISO 27001||Où vous en êtes sur l'ISO 27001]]</h3>
+      <p class="pct">31[[.||,]]1<small>[[%|| %]]</small></p>
+      <svg class="stack5" viewBox="0 0 110 12" preserveAspectRatio="none" role="img" aria-label="[[110 requirements: 3 evidenced, 27 implemented, 14 documented, 16 in progress, 50 not started||110 exigences : 3 prouvées, 27 en place, 14 documentées, 16 en cours, 50 non commencées]]"><rect class="k1" width="2.5" height="12"/><rect class="k2" x="3" width="26.5" height="12"/><rect class="k3" x="30" width="13.5" height="12"/><rect class="k4" x="44" width="15.5" height="12"/><rect class="k5" x="60" width="50" height="12"/></svg>
+      <ul class="legend"><li><i class="k1"></i>[[Evidenced||Prouvées]]<b>3</b></li><li><i class="k2"></i>[[Implemented||En place]]<b>27</b></li><li><i class="k3"></i>[[Documented||Documentées]]<b>14</b></li><li><i class="k4"></i>[[In progress||En cours]]<b>16</b></li><li><i class="k5"></i>[[Not started||Non commencées]]<b>50</b></li></ul>
+      <p>[[You leave with a dated action plan and a draft Statement of Applicability.||Vous repartez avec un plan d'action daté et un projet de déclaration d'applicabilité.]]</p>
+    </div>
+    <div class="tile rules">
+      <h3>[[Which rules apply to you||Quelles règles s'appliquent à vous]]</h3>
+      <ul class="rows"><li><b>[[GDPR||RGPD]]</b><span>[[personal data in the EU||données personnelles dans l'UE]]</span><em class="yes">[[Applies||S'applique]]</em></li><li><b>AI Act</b><span>[[builds AI models||construit des modèles d'IA]]</span><em class="yes">[[Applies||S'applique]]</em></li><li><b>NIS2</b><span>[[below the size threshold||sous le seuil de taille]]</span><em>[[Does not apply||Non concerné]]</em></li><li><b>DORA</b><span>[[no financial customers||aucun client financier]]</span><em>[[Does not apply||Non concerné]]</em></li></ul>
+      <p>[[What the law imposes, what your customers ask for, and who checks it.||Ce que la loi impose, ce que vos clients demandent, et qui le contrôle.]]</p>
+    </div>
+    <div class="tile agents">
+      <h3>[[What your AI agents can reach||Ce que vos agents IA peuvent atteindre]]</h3>
+      <ul class="rows"><li><b>Support reply agent</b><span>[[read tickets, read CRM, send mail||lit les tickets, lit le CRM, envoie des mails]]</span><em class="warn">[[Could leak data||Fuite possible]]</em></li><li><b>CRM clean-up</b><span>[[can delete, creator has left||peut supprimer, créateur parti]]</span><em class="warn">[[No owner||Sans responsable]]</em></li><li><b>Browser assistant</b><span>[[not permitted||interdit]]</span><em class="warn">[[Used 4 days ago||Utilisé il y a 4 jours]]</em></li><li><b>Release notes writer</b><span>[[read code||lit le code]]</span><em class="yes">[[Clear||Rien à signaler]]</em></li></ul>
+      <p>[[A register of who owns each agent, what it can access and how it could leak data. <a href="https://github.com/Yahmedd/grc-consultant-assistant/blob/main/workspaces/brightlane/output/agents_report.md" rel="noopener">See a sample report</a>||Un registre : qui est responsable de chaque agent, à quoi il accède et comment il pourrait divulguer des données. <a href="https://github.com/Yahmedd/grc-consultant-assistant/blob/main/workspaces/brightlane/output/agents_report_fr.md" rel="noopener">Voir un exemple de rapport</a>]]</p>
+    </div>
+    <div class="tile ink incident">
+      <div><h3>[[Who to notify after an incident||Qui prévenir après un incident]]</h3>
+      <p>[[Enter the time of detection. It proposes the authorities to notify and the deadlines, to confirm case by case.||Saisissez l'heure de détection. Il propose les autorités à prévenir et les délais, à confirmer au cas par cas.]]</p></div>
+      <ol class="clock"><li><b>0 h</b>[[Incident detected||Incident détecté]]</li><li><b>24 h</b>[[NIS2 early warning||Alerte précoce NIS2]]</li><li><b>72 h</b>[[GDPR and NIS2 notifications||Notifications RGPD et NIS2]]</li><li><b>[[1 month||1 mois]]</b>[[NIS2 final report||Rapport final NIS2]]</li></ol>
+    </div>
+  </div>
+  <p class="note">[[The figures come from the demo: Brightlane AI, a fictional company.||Les chiffres viennent de la démo : Brightlane AI, une entreprise fictive.]]</p>
   <ol class="flow">
     <li><b>[[You answer 26 questions||Vous répondez à 26 questions]]</b>[[A short Excel file: activity, size, customers, data, use of AI||Un fichier Excel court : activité, taille, clients, données, usage de l'IA]]</li>
     <li><b>[[The assistant works offline||L'assistant travaille hors ligne]]</b>[[One private folder per client. No client data goes to a cloud AI||Un dossier privé par client. Aucune donnée client ne part vers une IA dans le cloud]]</li>
     <li><b>[[It drafts from evidence||Il rédige à partir des preuves]]</b>[[If there is no evidence, it says so and flags the answer||Sans preuve, il le dit et signale la réponse]]</li>
     <li><b>[[I review every line||Je relis chaque ligne]]</b>[[The tool still makes mistakes, so nothing reaches you without my check||L'outil se trompe encore parfois : rien ne vous parvient sans ma vérification]]</li>
   </ol>
-  <div class="can">
-    <div><h3>[[Which rules apply to you||Quelles règles s'appliquent à vous]]</h3><p>[[GDPR, NIS2, DORA, AI Act: what the law imposes, what your customers ask for, and who checks it.||RGPD, NIS2, DORA, AI Act : ce que la loi impose, ce que vos clients demandent, et qui le contrôle.]]</p></div>
-    <div><h3>[[Where you stand on ISO 27001||Où vous en êtes sur l'ISO 27001]]</h3><p>[[118 requirements, each with a status or marked not applicable. You leave with a dated action plan and a draft Statement of Applicability.||118 exigences, chacune avec un statut ou marquée non applicable. Vous repartez avec un plan d'action daté et un projet de déclaration d'applicabilité.]]</p></div>
-    <div><h3>[[What your AI agents can reach||Ce que vos agents IA peuvent atteindre]]</h3><p>[[A register of the AI agents you use: who owns each one, what it can access and how it could leak data. <a href="https://github.com/Yahmedd/grc-consultant-assistant/blob/main/workspaces/brightlane/output/agents_report.md" rel="noopener">See a sample report</a>||Un registre des agents IA que vous utilisez : qui en est responsable, à quoi chacun accède et comment il pourrait divulguer des données. <a href="https://github.com/Yahmedd/grc-consultant-assistant/blob/main/workspaces/brightlane/output/agents_report_fr.md" rel="noopener">Voir un exemple de rapport</a>]]</p></div>
-    <div><h3>[[Who to notify after an incident||Qui prévenir après un incident]]</h3><p>[[Enter the time of detection. It proposes the authorities to notify and the deadlines, to confirm case by case.||Saisissez l'heure de détection. Il propose les autorités à prévenir et les délais, à confirmer au cas par cas.]]</p></div>
-  </div>
-  <p class="next">[[Need this for your company?||Besoin de cela pour votre entreprise ?]] <a href="#services">[[See the three missions I offer||Voir les trois missions que je propose]]</a></p>
 </div></section>
 
 <section class="exp" id="experience"><div class="wrap">
   <h2>[[Experience||Expérience]]</h2>
+  <div>
   <article class="job">
     <p class="when"><b>[[2026 to present||Depuis 2026]]</b>[[Remote, France||À distance, France]]</p>
     <div class="body">
@@ -104,49 +128,50 @@
     <div class="body"><h3>[[Internships||Stages]]</h3>
     <p>[[Infrastructure monitoring (Euro Tech Conseil), network security (Tunisie Telecom), data-leak detection and OSINT (ATHENA Experts, Forvis Mazars).||Supervision d'infrastructure (Euro Tech Conseil), sécurité réseau (Tunisie Telecom), détection de fuites de données et OSINT (ATHENA Experts, Forvis Mazars).]]</p></div>
   </article>
+  </div>
 </div></section>
 
-<section class="work" id="projects"><div class="wrap">
-  <h2>[[Projects, and what each one shows||Projets, et ce que chacun montre]]</h2>
-  <div class="feature" id="monitoring">
-    <div>
+<section class="work night" id="projects"><div class="wrap">
+  <h2>[[Projects||Projets]]</h2>
+  <article class="stage" id="monitoring">
+    <img class="scene" src="{{root}}img/platform.webp" width="1400" height="1200" loading="lazy" alt="[[Eleven server modules in a row, one pulled forward with red lights||Onze modules serveurs alignés, dont un sorti avec des voyants rouges]]">
+    <div class="say">
       <h3><a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener">[[A security monitoring platform, run inside a real company||Une plateforme de supervision de sécurité, dans une vraie entreprise]]</a></h3>
       <p>[[I designed it for my final-year project at Be Wireless Solutions and ran it on the company's test server, in a real company environment. It spots an attack, opens a case, adds threat intelligence and collects the evidence. The whole platform is written as code, so it can be rebuilt from scratch.||Je l'ai conçue pour mon projet de fin d'études chez Be Wireless Solutions, puis je l'ai fait tourner sur le serveur de test de l'entreprise, en environnement réel. Elle repère une attaque, ouvre un dossier, ajoute le renseignement sur la menace et collecte les preuves. Toute la plateforme est écrite en code : on peut la reconstruire de zéro.]]</p>
-      <p class="stack">Wazuh, Suricata, TheHive, MISP, Terraform, Ansible</p>
+      <p class="plates"><span>Wazuh</span><span>Suricata</span><span>TheHive</span><span>MISP</span><span>Terraform</span><span>Ansible</span></p>
     </div>
-    <figure>
-      <dl class="nums"><div><dt>[[tools working together||outils qui travaillent ensemble]]</dt><dd>11</dd></div><div><dt>[[alerts an hour after tuning, down from about 50||alertes par heure après réglage, contre environ 50]]</dt><dd>≤ 10</dd></div><div><dt>[[to detect the attacks I launched to test it||pour détecter les attaques que j'ai lancées pour la tester]]</dt><dd>&lt; 2 min</dd></div></dl>
-      <a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener"><picture><source media="(max-width:520px)" srcset="{{root}}img/detection-tests-phone.png" width="780" height="872"><img src="{{root}}img/detection-tests.png" width="1000" height="660" loading="lazy" alt="[[Terminal: 19 of 19 custom network rules fire on their attack traffic||Terminal : 19 règles réseau sur 19 se déclenchent sur leur trafic d'attaque]]"></picture></a>
-      <figcaption>[[The public version, tested on attack traffic I generate: all 19 custom network rules fire. Each detection is linked to the ISO 27001 control it supports.||La version publique, testée sur du trafic d'attaque que je génère : les 19 règles réseau se déclenchent. Chaque détection est reliée à la mesure ISO 27001 qu'elle appuie.]]</figcaption>
-    </figure>
-  </div>
-  <div class="feature">
-    <div>
+    <dl class="nums"><div><dt>[[tools working together||outils qui travaillent ensemble]]</dt><dd>11</dd></div><div><dt>[[alerts an hour after tuning, down from about 50||alertes par heure après réglage, contre environ 50]]</dt><dd>≤ 10</dd></div><div><dt>[[to detect the attacks I launched to test it||pour détecter les attaques que j'ai lancées pour la tester]]</dt><dd>&lt; 2 min</dd></div></dl>
+  </article>
+  <figure class="proof"><a href="https://github.com/Yahmedd/soc-as-code-platform" rel="noopener"><picture><source media="(max-width:520px)" srcset="{{root}}img/detection-tests-phone.png" width="780" height="872"><img src="{{root}}img/detection-tests.png" width="1000" height="660" loading="lazy" alt="[[Terminal: 19 of 19 custom network rules fire on their attack traffic||Terminal : 19 règles réseau sur 19 se déclenchent sur leur trafic d'attaque]]"></picture></a><figcaption>[[The public version, tested on attack traffic I generate: all 19 custom network rules fire. Each detection is linked to the ISO 27001 control it supports.||La version publique, testée sur du trafic d'attaque que je génère : les 19 règles réseau se déclenchent. Chaque détection est reliée à la mesure ISO 27001 qu'elle appuie.]]</figcaption></figure>
+  <div class="pair">
+  <article class="feature">
+    <div class="txt">
       <h3><a href="https://github.com/Yahmedd/nis2-dora-iso27001-mapping" rel="noopener">[[How far ISO 27001 takes you with NIS2, DORA and SOC 2||Jusqu'où l'ISO 27001 vous mène pour NIS2, DORA et SOC 2]]</a></h3>
       <p>[[I mapped each requirement to the ISO 27001:2022 controls that cover it, rated the coverage, and listed the gaps an ISMS must close.||J'ai relié chaque exigence aux mesures ISO 27001:2022 qui la couvrent, noté la couverture et listé les écarts qu'un SMSI doit combler.]]</p>
-      <p class="stack">NIS2, DORA, SOC 2</p>
+      <p class="plates"><span>NIS2</span><span>DORA</span><span>SOC 2</span></p>
     </div>
     <figure>
 {{coverage}}
     </figure>
-  </div>
-  <div class="feature">
-    <div>
+  </article>
+  <article class="feature">
+    <div class="txt">
       <h3><a href="https://github.com/Yahmedd/iso27001-maturity-assessment-sample" rel="noopener">[[ISO 27001 maturity assessment of a fictional fintech||Évaluation de maturité ISO 27001 d'une fintech fictive]]</a></h3>
       <p>[[Maturity scoring with a prioritised roadmap, an EBIOS Risk Manager analysis and a business continuity plan.||Notation de la maturité avec feuille de route priorisée, analyse EBIOS Risk Manager et plan de continuité d'activité.]]</p>
-      <p class="stack">ISO 27001, EBIOS RM, ISO 22301</p>
+      <p class="plates"><span>ISO 27001</span><span>EBIOS RM</span><span>ISO 22301</span></p>
     </div>
     <figure>
 {{maturity}}
     </figure>
-  </div>
-  <div class="feature">
-    <div>
+  </article>
+  <article class="feature">
+    <div class="txt">
       <h3><a href="https://github.com/Yahmedd/aws-cloud-security-lab" rel="noopener">[[AWS cloud security lab||Lab de sécurité cloud AWS]]</a></h3>
       <p>[[One square per web request over 24 hours: the firewall blocked 523 (filled) and let 207 through. The traffic is our own attack tests plus scanners from the internet, on 27 November 2025.||Un carré par requête web sur 24 heures : le pare-feu en a bloqué 523 (pleins) et laissé passer 207. Le trafic vient de nos propres tests d'attaque et de scanners d'internet, le 27 novembre 2025.]]</p>
-      <p class="stack">AWS, IAM, WAF</p>
+      <p class="plates"><span>AWS</span><span>IAM</span><span>WAF</span></p>
     </div>
     <figure><div class="plot">{{firewall}}</div></figure>
+  </article>
   </div>
   <h3 class="more">[[More projects||Autres projets]]</h3>
   <ul class="projects">
@@ -165,12 +190,11 @@
   </ul>
 </div></section>
 
-<section class="alt" id="services"><div class="wrap">
-  <h2>[[What I can do for your company||Ce que je peux faire pour votre entreprise]]</h2>
-  <p class="intro">[[Three missions for startups and small companies. Each one has a clear end, and your team keeps everything I produce.||Trois missions pour les startups et les petites entreprises. Chacune a une fin claire, et votre équipe garde tout ce que je produis.]]</p>
+<section class="services" id="services"><div class="wrap">
+  <h2 class="split">[[What I can do for your company.||Ce que je peux faire pour votre entreprise.]] <span>[[Three missions for startups and small companies. Each one has a clear end, and your team keeps everything I produce.||Trois missions pour les startups et les petites entreprises. Chacune a une fin claire, et votre équipe garde tout ce que je produis.]]</span></h2>
   <div class="offers">
     <article class="offer">
-      <svg viewBox="0 0 280 150" aria-hidden="true"><rect class="p-bg" x=".5" y=".5" width="279" height="149" rx="8"/><g class="p-line"><rect x="20" y="24" width="96" height="8" rx="4"/><rect x="20" y="52" width="80" height="8" rx="4"/><rect x="20" y="80" width="104" height="8" rx="4"/><rect x="20" y="108" width="72" height="8" rx="4"/><rect x="140" y="24" width="84" height="8" rx="4"/><rect x="140" y="52" width="68" height="8" rx="4"/><rect x="140" y="108" width="76" height="8" rx="4"/><rect x="140" y="80" width="40" height="8" rx="4"/></g><rect class="p-on" x="246" y="21" width="14" height="14" rx="3"/><rect class="p-on" x="246" y="49" width="14" height="14" rx="3"/><rect class="p-off" x="246.75" y="77.75" width="12.5" height="12.5" rx="3"/><rect class="p-on" x="246" y="105" width="14" height="14" rx="3"/></svg>
+      <img class="grey" src="{{root}}img/service-questionnaire.webp" width="1120" height="840" loading="lazy" alt="">
       <h3>[[Security questionnaire, answered||Questionnaire de sécurité, rempli]]</h3>
       <p class="why">[[A bigger customer sent you a security questionnaire, and the sale is waiting for it.||Un client plus grand que vous envoie un questionnaire de sécurité, et la vente attend votre réponse.]]</p>
       <ul><li>[[Up to about 150 questions, answered from your evidence||Jusqu'à environ 150 questions, traitées à partir de vos preuves]]</li><li>[[Gaps listed honestly, with what to fix first||Les écarts signalés clairement, avec les priorités]]</li><li>[[An answer library for the next questionnaire||Une base de réponses pour le prochain questionnaire]]</li></ul>
@@ -178,7 +202,7 @@
       <a class="btn" href="mailto:mejbriahmed10@gmail.com?subject=[[Security%20questionnaire||Questionnaire%20de%20s%C3%A9curit%C3%A9]]">[[Talk about your questionnaire||Parlons de votre questionnaire]]</a>
     </article>
     <article class="offer">
-      <svg viewBox="0 0 280 150" aria-hidden="true"><rect class="p-bg" x=".5" y=".5" width="279" height="149" rx="8"/><g>{{matrix}}</g></svg>
+      <img class="neon" src="{{root}}img/service-readiness.webp" width="1120" height="840" loading="lazy" alt="">
       <h3>[[ISO 27001 readiness||Préparation à l'ISO 27001]]</h3>
       <p class="why">[[You want to start ISO 27001, or show a customer a serious plan, and you don't know where to begin.||Vous voulez lancer l'ISO 27001, ou montrer un plan sérieux à un client, sans savoir par où commencer.]]</p>
       <ul><li>[[Gap analysis on the whole standard||Analyse d'écarts sur toute la norme]]</li><li>[[First risk register and a prioritised action plan||Premier registre des risques et plan d'action priorisé]]</li><li>[[The first key policies||Les premières politiques clés]]</li><li class="no">[[Certification itself comes from an accredited body||La certification, elle, est délivrée par un organisme accrédité]]</li></ul>
@@ -186,7 +210,7 @@
       <a class="btn" href="mailto:mejbriahmed10@gmail.com?subject=[[ISO%2027001%20readiness||Pr%C3%A9paration%20ISO%2027001]]">[[Talk about ISO 27001||Parlons d'ISO 27001]]</a>
     </article>
     <article class="offer">
-      <svg viewBox="0 0 280 150" aria-hidden="true"><rect class="p-bg" x=".5" y=".5" width="279" height="149" rx="8"/><path class="p-wire" d="M60 45h70M60 75h70M60 105h70M150 75h70"/><g class="p-line"><rect x="24" y="34" width="36" height="22" rx="4"/><rect x="24" y="64" width="36" height="22" rx="4"/><rect x="24" y="94" width="36" height="22" rx="4"/></g><rect class="p-2" x="118" y="30" width="44" height="90" rx="8"/><rect class="p-on" x="130" y="65" width="20" height="20" rx="4"/><rect class="p-on" x="220" y="57" width="36" height="36" rx="8"/><path d="m230 75 6 6 10-12" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <img class="ink" src="{{root}}img/service-base.webp" width="1120" height="840" loading="lazy" alt="">
       <h3>[[Secure base for a startup||Socle de sécurité pour startup]]</h3>
       <p class="why">[[You run a few Linux servers and nobody on the team is in charge of security.||Vous avez quelques serveurs Linux et personne dans l'équipe n'est chargé de la sécurité.]]</p>
       <ul><li>[[Hardened servers, controlled access, logs||Serveurs durcis, accès maîtrisés, journaux]]</li><li>[[Open-source monitoring, described as code||Supervision open source, décrite sous forme de code]]</li><li>[[A handover to your team||Une passation à votre équipe]]</li><li class="no">[[No 24/7 monitoring||Pas de surveillance 24/7]]</li></ul>
@@ -202,11 +226,11 @@
   <div><h2>[[Education||Formation]]</h2><ul><li><b>[[Engineering degree, Systems and Network Security||Diplôme d'ingénieur, sécurité des systèmes et réseaux]]</b><span>TEK-UP, Tunis</span></li><li><b>[[Master 1, Systems and Infrastructure Security||Master 1, sécurité des systèmes et des infrastructures]]</b><span>ISI, Tunis</span></li><li><b>[[Bachelor's, Network and Systems Engineering||Licence, ingénierie des réseaux et systèmes]]</b><span>ISI, Tunis</span></li><li><b>[[Languages||Langues]]</b><span>[[Arabic (native), English (fluent, TOEFL iBT 90), French (B2)||Arabe (langue maternelle), anglais (courant, TOEFL iBT 90), français (B2)]]</span></li></ul></div>
 </div></section>
 
-<section class="contact band" id="contact"><div class="wrap">
+<section class="contact" id="contact"><div class="wrap">
   <div><h2>[[Hiring, or facing a security deadline?||Vous recrutez, ou une échéance de sécurité approche ?]]</h2><p>[[Write to me with the role or the deadline. I read English and French.||Écrivez-moi avec le poste ou l'échéance, en français ou en anglais.]]</p></div>
-  <div class="actions"><a class="btn" href="mailto:mejbriahmed10@gmail.com">[[Email me||M'écrire]]</a><a href="Ahmed_Mejbri_CV.pdf">CV (PDF)</a><a href="https://www.linkedin.com/in/ahmedmejbri" rel="noopener">LinkedIn</a><a href="https://github.com/Yahmedd" rel="noopener">GitHub</a></div>
+  <div class="actions reach"><a class="btn" href="mailto:mejbriahmed10@gmail.com">[[Email me||M'écrire]]</a><a href="Ahmed_Mejbri_CV.pdf">CV (PDF)</a><a href="https://www.linkedin.com/in/ahmedmejbri" rel="noopener">LinkedIn</a><a href="https://github.com/Yahmedd" rel="noopener">GitHub</a></div>
 </div></section>
 </main>
-<footer class="band"><div class="wrap"><span>© 2026 Ahmed Mejbri</span><span>[[No cookies, no tracking, no scripts on this page. GitHub hosts it and logs visitor IP addresses.||Ni cookies, ni suivi, ni script sur cette page. GitHub l'héberge et journalise les adresses IP des visiteurs.]]</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Ahmed Mejbri</span><span>[[No cookies, no tracking, no scripts on this page. GitHub hosts it and logs visitor IP addresses.||Ni cookies, ni suivi, ni script sur cette page. GitHub l'héberge et journalise les adresses IP des visiteurs.]]</span></div></footer>
 </body>
 </html>

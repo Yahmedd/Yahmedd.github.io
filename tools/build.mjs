@@ -36,14 +36,14 @@ const WORDS = {
     coverage: (n) => `One square per requirement, ${n} in total. A gap is something ISO 27001 does not ask for, so it needs its own process or document.`,
     numbers: "See the numbers", framework: "Framework", total: "Total", domain: "Domain", now: "Today", target: "Target",
     maturity: (n, s) => `Velmora Payments, a fictional company. Maturity from 0 to 5 in ${n} domains, widest gap first. Overall score: ${s}.`,
-    num: (v) => v.toFixed(1), name: (d) => d, domcol: "132px",
+    num: (v) => v.toFixed(1), name: (d) => d, domcol: "132px", h1: "11.5em",
   },
   fr: {
     levels: { Full: "Complète", Partial: "Partielle", Gap: "Écart" }, covered: (a, b) => `${a} sur ${b} entièrement couvertes`,
     coverage: (n) => `Un carré par exigence, ${n} au total. Un écart est un point que l'ISO 27001 ne demande pas : il faut un processus ou un document à part.`,
     numbers: "Voir les chiffres", framework: "Référentiel", total: "Total", domain: "Domaine", now: "Aujourd'hui", target: "Cible",
     maturity: (n, s) => `Velmora Payments, entreprise fictive. Maturité de 0 à 5 dans ${n} domaines, du plus grand écart au plus petit. Note globale : ${s}.`,
-    num: (v) => v.toFixed(1).replace(".", ","), domcol: "128px",
+    num: (v) => v.toFixed(1).replace(".", ","), domcol: "128px", h1: "17em",
     name: (d) => {
       const fr = { Risk: "Risques", Suppliers: "Fournisseurs", Incidents: "Incidents", Governance: "Gouvernance", Assets: "Actifs", Continuity: "Continuité", People: "Personnes", "Identity and access": "Identités et accès", Operations: "Exploitation", Cryptography: "Cryptographie", Development: "Développement" }[d];
       if (!fr) throw new Error(`No French name for the domain "${d}"`);
@@ -93,19 +93,16 @@ ${lines}
     <details><summary>${w.numbers}</summary><table><thead><tr><th scope="col">${w.domain}</th><th scope="col">${w.now}</th><th scope="col">${w.target}</th></tr></thead><tbody>${table}</tbody></table></details>`;
 }
 
-// Small risk matrix used as the picture of the ISO 27001 service.
-const matrix = [0, 1, 2, 3, 4].flatMap((r) => [0, 1, 2, 3, 4].map((c) => `<rect class="p-${c + (4 - r) >= 6 ? 3 : c + (4 - r) >= 3 ? 2 : 1}" x="${20 + c * 49}" y="${15 + r * 24.5}" width="44" height="20" rx="3"/>`)).join("")
-  + [[3, 0], [2, 1], [4, 1], [1, 3], [2, 3]].map(([c, r]) => `<circle class="p-dot" cx="${42 + c * 49}" cy="${25 + r * 24.5}" r="4"/>`).join("");
 
 const source = read("src/page.html");
 if (source.split("[[").length !== source.split("]]").length || source.split("[[").length !== source.split("||").length) throw new Error("src/page.html: a [[English||French]] pair is incomplete");
 
 for (const [lang, out, root] of [["en", "index.html", ""], ["fr", "fr/index.html", "../"]]) {
   const fill = (text, values) => text.replace(/\{\{(\w+)\}\}/g, (all, k) => { if (!(k in values)) throw new Error("Unknown " + all); return values[k]; });
-  const style = fill(read("src/style.css"), { root, domcol: WORDS[lang].domcol });
+  const style = fill(read("src/style.css"), { root, domcol: WORDS[lang].domcol, h1: WORDS[lang].h1 });
   const firewall = read("src/firewall.svg").trim().replace(/aria-label="[^"]*"/, `aria-label="${lang === "en" ? "730 squares: 523 blocked, 207 allowed" : "730 carrés : 523 bloqués, 207 autorisés"}"`);
   let page = source.replace(/\[\[([\s\S]*?)\|\|([\s\S]*?)\]\]/g, (_, en, fr) => (lang === "en" ? en : fr.replace(/ ([:;?!])/g, "\u00a0$1")));
-  page = fill(page, { lang, root, style, stylehash: sha(style), firewall, matrix, coverage: coverage(lang), maturity: maturity(lang) });
+  page = fill(page, { lang, root, style, stylehash: sha(style), firewall, coverage: coverage(lang), maturity: maturity(lang) });
   writeFileSync(path(out), page);
   console.log(out, Math.round(page.length / 1024) + " KB");
 }
